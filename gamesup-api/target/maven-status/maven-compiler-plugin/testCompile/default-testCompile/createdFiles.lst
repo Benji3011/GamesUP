@@ -1,0 +1,5 @@
+com/gamesup/controller/AuthenticationControllerTest.class
+com/gamesup/service/GameServiceImplTest.class
+com/gamesup/repository/UserRepositoryTest.class
+com/gamesup/controller/GameControllerTest.class
+com/gamesup/service/AuthenticationServiceImplTest.class
